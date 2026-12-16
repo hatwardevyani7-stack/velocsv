@@ -9,6 +9,7 @@ include_directories(include)
 add_executable(velocsv_cli
     src/main.cpp
     src/mmap_reader.cpp
+    src/parser.cpp
 )
 
 target_compile_options(velocsv_cli PRIVATE -O3 -Wall -Wextra)
